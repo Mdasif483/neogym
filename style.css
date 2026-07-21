@@ -1,0 +1,439 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+  }
+.logo{
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: 900;
+    color: #ffffff;
+
+}
+.myheader{
+    background-color: #522633;
+    display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 20px 30px;
+
+
+
+}
+.navbar{
+    display: flex;
+    
+   
+}
+#myhome{
+    position: relative;
+}
+#myhome::after{
+    content: "";
+    height: 3px;
+    width: 100%;
+    background-color: #FF2953;
+    position: absolute;
+    left: 0px;
+    bottom: 0px;
+    border-radius: 3px;
+
+}
+.navbar_link{
+    position: relative;
+}
+.navbar_link::after{
+    content: "";
+    height: 3px;
+    width: 100%;
+    background-color: #FF2953;
+    position: absolute;
+    border-radius: 3px;
+    display: none;
+}
+.navbar_link:hover::after{
+    display: block;
+}
+
+.navbar h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+}
+.navbar h1 a{
+    text-decoration: none;
+    color: black;
+    margin: 10px 20px;
+    font-weight: 500;
+    font-size: 20px;
+    color: white;
+    text-transform: uppercase;
+    
+
+}
+.mysection{
+    background-image: url(./WhatsApp\ Image\ 2024-11-30\ at\ 21.43.21_b4fb5aa6.jpg);
+    background-size: cover;
+    background-position: top;
+    background-attachment: fixed;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.mysection_div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 100px;
+    color: #ffffff;
+    font-weight: 900;
+
+
+}
+.mysection_div p{
+    padding: 0px 100px;
+    text-align: center;
+    font-size: 23px;
+    margin-top: 40px;
+    position: absolute;
+    bottom: 150px;
+    font-weight: 400;
+
+}
+.mysection_div h1{
+    margin-top: 5px;
+    font-size: 60px;
+    position: absolute;
+    top: 150px;
+}
+.mysection_div h2{
+    margin-top: 15px;
+    font-size: 40px;
+    position: absolute;
+    top: 70px;
+}
+.mysection_div h3{
+    margin-top: 15px;
+    font-size: 30px;
+    position: absolute;
+    top: 10px;
+}
+button{
+    height: 50px;
+    width: 180px;
+    text-align: center;
+    font-size: 20px;
+    margin-top: 30px;
+    border: 1px solid #ffffff;
+    background-color: #522633;
+    color: white;
+    position: absolute;
+    bottom: 10px;
+}
+button:hover{
+   
+    background-color: #46202b;
+}
+
+.icons{
+    background-image: url(./WhatsApp\ Image\ 2024-11-30\ at\ 21.43.22_83e2a3ab.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    /* padding: 20px 70px; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+   
+    
+    
+}
+.circle{
+    display: flex;
+    gap: 10px;
+    margin: 20px 0px;
+}
+.circle > div{
+    height: 20px;
+    width: 20px;
+    border: 1px solid #ffffff;
+    border-radius: 50%;
+   
+}
+.circle > div:hover{
+    border: 3px solid #ffffff;
+}
+
+.icons > h1{
+    text-align: center;
+    font-size: 30px;
+    padding: 20px 0px;
+    text-transform: uppercase;
+    color: #ffffff;
+    
+
+}
+.all_icons{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 50px 0px;
+}
+.icon_box i{
+    font-size: 50px;
+
+}
+.icon_box{
+    font-size: 20px;
+    text-align: center;
+    color: #ffffff;
+    padding: 0px 60px;
+}
+.icon_box > h1{
+    font-size: 25px;
+    padding: 20px 0px;
+    
+}
+.icon_box > p{
+    font-size: 18px;
+}
+
+.healthy{
+    background-image: url(./WhatsApp\ Image\ 2024-11-30\ at\ 21.43.21_f2b7cb3f.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 50px;
+    font-size: 20px;
+}
+.healthy_mind{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+}
+.healthy_mind h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-bottom: 20px;
+    font-size: 30px;
+}
+.healthy_mind p{
+    text-align: center;
+    padding: 20px 0px;
+
+   
+}
+.healthy_mind input{
+   margin-top: 50px;
+   padding: 15px 40px;
+   background-color: #522633;
+   border: 1px solid #ffffff;
+   text-transform: uppercase;
+   color: #ffffff;
+   font-weight: 500;
+}
+.healthy_mind input:hover{
+    background-color: #ffffff;
+    color: black;
+
+}
+.picture{
+    background-image: url(./WhatsApp\ Image\ 2024-11-30\ at\ 21.43.22_98d776bb.jpg);
+    background-size: cover;
+     background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+    
+}
+.picture_div{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    position: relative;
+    margin: 70px 30px;
+    color: #ffffff;
+    flex-wrap: wrap;
+}
+#image_div1{
+    background-image: url(./WhatsApp\ Image\ 2024-11-30\ at\ 21.43.21_8899e477.jpg);
+    height: 400px;
+    width: 350px;
+    background-size: cover;
+    margin: 10px 30px;
+    
+}
+.picture > h1{
+    color: #ffffff;
+    font-size: 40px;
+    margin: 50px 0px;
+   
+}
+.image h2{
+    position: absolute;
+    top: -35px;
+}
+.image{
+    display: flex;
+    justify-content: center;
+    border-radius: 15px;
+    flex-wrap: wrap;
+
+    
+}
+#image_div2{
+    background-image: url(./WhatsApp\ Image\ 2024-11-30\ at\ 21.43.21_f0869554.jpg);
+    height: 400px;
+    width: 350px;
+    background-size: cover;
+    margin: 10px 30px;
+    
+
+}
+#image_div3{
+    background-image: url(./WhatsApp\ Image\ 2024-11-30\ at\ 21.43.22_5a2e175d.jpg);
+    height: 400px;
+    width: 350px;
+    background-size: cover;
+    margin: 10px 30px;
+    
+}
+.picture_icon{
+    height: 60px;
+    width: 250px;
+    background-color: aliceblue;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   color: #FD2121;
+   font-size: 25px;
+   border-radius: 50px;
+   position: absolute;
+   bottom: -25px;
+   flex-wrap: wrap;
+   
+
+}
+#image_icon3 i{
+    padding: 0px 20px;
+}
+#image_icon2 i{
+    padding: 0px 20px;
+}
+#image_icon1 i{
+    padding: 0px 20px;
+}
+
+.last-section{
+    background-color: #27223F;
+    display: flex;
+    
+    height: 500px;
+    /* margin: 30px 20px; */
+    position: relative;
+
+}
+.last-section img{
+   /* margin: 20px 40px; */
+   width: 700px;
+}
+.myallinputs{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-right: 50px;
+    position: absolute;
+    bottom: 30px;
+    right: 100px;
+ 
+}
+.input h1{
+    text-align: center;
+    /* margin: 0px 50px; */
+    position: absolute;
+    top: 60px;
+    font-size: 40px;
+    margin-left: 100px;
+    color: #ffffff;
+ 
+}
+
+
+.input_box{
+    padding: 5px 10px;
+    margin: 10px 0px;
+    font-size: 20px;
+    width: 400px;
+}
+#text2{
+    height: 100px;
+}
+#send{
+    height: 40px;
+    width: 150px;
+   margin-left: 250px;
+   margin-top: 20px;
+   background-color: #FF2953;
+   color: white;
+   text-transform: uppercase;
+   border: 1px solid #FF2953;
+
+}
+
+.content{
+    background-color: #252233;
+    display: flex;
+    justify-content: center;
+}
+.content_div{
+    display: flex;
+    padding: 30px ;
+    column-gap: 70px;
+   justify-content: center;
+   align-items: center;
+   /* padding: 50px 100px; */
+    
+}
+
+    
+    
+
+.content_box{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 100px;
+    font-size: 20px;
+    color: white;
+}
+.fa-solid{
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+.content_box a{
+    color: white;
+    text-decoration: none;
+}
+.myfooter{
+    background-color: #ffffff;
+    text-transform: capitalize;
+    text-align: center;
+    padding: 20px;
+    font-weight: 600;
+   
+}
